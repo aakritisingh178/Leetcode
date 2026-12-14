@@ -1,6 +1,5 @@
 class Solution {
 public:
-
 int num(char c){
     if(c=='I') return 1;
     else if(c=='V') return 5;
@@ -17,8 +16,7 @@ int num(char c){
             sum += num(s[0]);
             return sum;
         }
-       
-        while(index<s.size()-1){
+         while(index<s.size()-1){
             if(num(s[index])< num(s[index+1])){
                 sum -= num(s[index]);
             }
