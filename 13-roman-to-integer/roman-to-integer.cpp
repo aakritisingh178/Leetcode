@@ -13,10 +13,7 @@ int num(char c){
 }
     int romanToInt(string s) {
         int sum=0,index =0;
-        if(s.size() == 1){
-            sum += num(s[0]);
-            return sum;
-        }
+       
         while(index<s.size()-1){
             if(num(s[index])< num(s[index+1])){
                 sum -= num(s[index]);
